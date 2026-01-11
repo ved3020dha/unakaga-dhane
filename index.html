@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For my kuchupuchu♥️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎶 Background Music -->
+<audio id="bgMusic" loop>
+  <source src="your-eyes.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💌 OPENING SCREEN -->
+<div id="opening" class="screen active">
+  <div class="letter">L</div>
+  <p class="opening-text">
+    Love is the quiet way my heart leans toward you without asking permission.
+    It’s the warmth that settles in my chest when I think of your smile...
+  </p>
+  <button onclick="startExperience()">Open</button>
+</div>
+
+<!-- 🌸 MAIN SECTIONS -->
+<div id="sections" class="screen">
+  <div class="sections-container">
+    <img src="section1.png" onclick="openSection(1)">
+    <img src="section2.png" onclick="openSection(2)">
+    <img src="section3.png" onclick="openSection(3)">
+  </div>
+</div>
+
+<!-- 💖 HIDDEN MESSAGES -->
+<div id="hidden" class="screen">
+  <img id="hiddenImage">
+  <button onclick="nextHidden()">Next</button>
+</div>
+
+<!-- 🔁 RESTART -->
+<button id="restart" onclick="restart()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
